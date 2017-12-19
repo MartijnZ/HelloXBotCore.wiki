@@ -1,5 +1,3 @@
-# HelloXBotCore 
-
 This tutorial demonstrates how to create and launch an XBotCorePlugin. 
 Before starting, make sure you have properly [installed advr-superbuild](https://github.com/ADVRHumanoids/advr-superbuild/wiki#installation), updated your ```.bashrc```, and have [an account on github](https://github.com/). 
 
