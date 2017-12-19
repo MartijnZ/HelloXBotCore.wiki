@@ -56,7 +56,7 @@ In `$ROBOTOLOGY_ROOT/cmake/`, create a cmake-file `BuildHelloXBotCore.cmake` wit
                 )
 
 This file tells describes the location of our newly created plugin.
-Then, we need to ensure that the advr-suberbuild configurator can find our plugin. This is achieved by modifying the `CMakelists.txt` located in the projects folder. Open this file (`$ROBOTOLOGY_ROOT/projects/CMakelists.txt`), and add the following at the bottom of the file
+Then, we need to ensure that the advr-suberbuild configurator can find our plugin. This is achieved by modifying the `CMakelists.txt` located in the projects folder. Open this file (`$ROBOTOLOGY_ROOT/projects/playground/CMakelists.txt`), and add the following at the bottom of the file
 
     # Compileproject_HelloXBOTCore
     find_or_build_package_with_tag(HelloXBotCore OFF)
@@ -66,7 +66,7 @@ Now, we are ready to build `HelloXBotCore`, move to the build folder and open th
     user@user-desktop:~$ cd $ROBOTOLOGY_ROOT/build
     user@user-desktop:~$ROBOTOLOGY_ROOT/build $ ccmake ..
 
-Activate the flag `USE_DRC_CORE_PACKAGES` and press `c`. After reconfiguring the package `SUPERBUILD_HelloXBotCore` should be visible. Set its flag, press `c` and finaly `g` to generate the Makefile. Then, we can make advr-superbuild
+Press `c` to reload all packages. After relaoding the `SUPERBUILD_HelloXBotCore` should be visible. Set its flag, press `c` and finally `g` to generate the Makefile. Then, we can make advr-superbuild
     
     user@user-desktop:~$ROBOTOLOGY_ROOT/build $ make 
 
