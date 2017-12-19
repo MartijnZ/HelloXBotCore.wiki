@@ -119,3 +119,4 @@ On the terminal you will see something like:
 Here, we also launched the roscore, as XBotCore will search for it.
 
 ## Making your Plugin do something useful
+... [Ongoing]
