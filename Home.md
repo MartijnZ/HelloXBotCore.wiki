@@ -35,6 +35,8 @@ The newly created `HelloXBotCore` folder has the following files and folders
     └── src
     └── HelloXBotCore_plugin.cpp
 
+***Note*** Limit the length of your plugin name. Names such as 'CartesianImpedanceControl' are too long to work together with Xenomai. 
+
 ### Plugin Compilation
 
 In order to make this plugin ready to go, we need to [add it to the superbuild](https://github.com/ADVRHumanoids/advr-superbuild/wiki#creating-a-new-project-in-github-and-adding-it-to-the-superbuild). This requires the superbuild to locate your newly created plugin. 
